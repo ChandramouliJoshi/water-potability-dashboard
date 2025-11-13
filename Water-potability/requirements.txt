@@ -1,0 +1,17 @@
+# Core
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+# Visualization
+matplotlib
+seaborn
+shap
+
+# Dashboard
+streamlit
+
+# Optional (for extended visuals, not mandatory)
+plotly
